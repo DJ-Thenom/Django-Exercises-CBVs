@@ -1,0 +1,9 @@
+
+
+{% for product in productlist %}
+
+<a href="{% url 'detail' product.id %}">{{product.name}}</a>
+
+{% endfor %}
+
+<a href="{% url 'create' %}">Create new product</a>

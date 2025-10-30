@@ -1,0 +1,7 @@
+{{product.name}}
+<br>
+{{product.price}}
+
+
+<a href="{% url 'delete' product.id %}">delete {{product.name}}</a>
+<a href="{% url 'edit' product.id %}">edit {{product.name}}</a>
