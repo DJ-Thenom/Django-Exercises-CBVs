@@ -8,4 +8,5 @@ urlpatterns = [
     path('create/', ProductCreate.as_view(), name='create'),
     path('delete/<int:pk>', ProductDelete.as_view(), name='delete'),
     path('edit/<int:pk>', ProductEdit.as_view(), name='edit'),
+    
 ]
